@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DAWNWARDEN — Rewind the Broken Sun: Sail, Ride &amp; Fly 9 Shards Home</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #141a30; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Dawnwarden: an open world atlas of nine biomes. Walk with WASD, board boats, karts, balloons and trains with E, install nine sun-shards with F to rewind the broken sun, and open the atlas map with M."></canvas>
+<p id="status" role="status" aria-live="polite">Dawnwarden — rewind the broken sun across nine biomes.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
